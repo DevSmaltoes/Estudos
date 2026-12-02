@@ -1,0 +1,105 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "exercicioRepeticau",
+            "request": "launch",
+            "mainClass": "maratonajava.introdução.exercicioRepeticau",
+            "projectName": "Java_727448d9"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "OlaDevDavi",
+            "request": "launch",
+            "mainClass": "maratonajava.introdução.OlaDevDavi",
+            "projectName": "Java_727448d9"
+        },
+        {
+            "type": "java",
+            "name": "breakNoFor",
+            "request": "launch",
+            "mainClass": "maratonajava.introdução.breakNoFor",
+            "projectName": "Java_727448d9"
+        },
+        {
+            "type": "java",
+            "name": "condicionais",
+            "request": "launch",
+            "mainClass": "maratonajava.introdução.condicionais",
+            "projectName": "Java_727448d9"
+        },
+        {
+            "type": "java",
+            "name": "exercicio",
+            "request": "launch",
+            "mainClass": "maratonajava.introdução.exercicio",
+            "projectName": "Java_727448d9"
+        },
+        {
+            "type": "java",
+            "name": "exercicioFor",
+            "request": "launch",
+            "mainClass": "maratonajava.introdução.exercicioFor",
+            "projectName": "Java_727448d9"
+        },
+        {
+            "type": "java",
+            "name": "exercicioRepeticao",
+            "request": "launch",
+            "mainClass": "maratonajava.introdução.exercicioRepeticao",
+            "projectName": "Java_727448d9"
+        },
+        {
+            "type": "java",
+            "name": "operadores",
+            "request": "launch",
+            "mainClass": "maratonajava.introdução.operadores",
+            "projectName": "Java_727448d9"
+        },
+        {
+            "type": "java",
+            "name": "repetir",
+            "request": "launch",
+            "mainClass": "maratonajava.introdução.repetir",
+            "projectName": "Java_727448d9"
+        },
+        {
+            "type": "java",
+            "name": "switchi",
+            "request": "launch",
+            "mainClass": "maratonajava.introdução.switchi",
+            "projectName": "Java_727448d9"
+        },
+        {
+            "type": "java",
+            "name": "ternario",
+            "request": "launch",
+            "mainClass": "maratonajava.introdução.ternario",
+            "projectName": "Java_727448d9"
+        },
+        {
+            "type": "java",
+            "name": "tipos01",
+            "request": "launch",
+            "mainClass": "maratonajava.introdução.tipos01",
+            "projectName": "Java_727448d9"
+        },
+        {
+            "type": "java",
+            "name": "tiposExercicio",
+            "request": "launch",
+            "mainClass": "maratonajava.introdução.tiposExercicio",
+            "projectName": "Java_727448d9"
+        }
+    ]
+}
