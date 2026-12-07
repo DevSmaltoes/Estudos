@@ -1,0 +1,11 @@
+coesão é fazer o codigo ter um sentido coeso.
+
+exemplo:
+
+temos uma classe estudante, e queremos ter um professor.
+você pode criar esse professor na classe estudante com IdadeP, sexoP e nomeP,
+isso funciona, mas em longo prazo, faria um codigo desorganizado.
+O correto seria fazer uma nova classe professor e definir os atributos de professor  nessa classe
+
+sobre referências, quando criamos um novo objeto (ex: carro mustang = new carro()) mustang é a refência ao objeto guardado em mémoria.
+se criarmos outro objeto (ex: c2) e fizermos c1 = c2, c1 irá referenciar o objeto em mémoria de c2 👍

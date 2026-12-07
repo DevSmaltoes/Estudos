@@ -1,0 +1,19 @@
+package maratonajava.javacore.metodosclasses.models;
+
+public class calculadora {
+    public void soma() {
+        System.out.println("soma : "+ (10 + 10));
+    }
+
+    public void subtracao() {
+        System.out.println("subtração : "+ (10 - 5));
+    }
+
+    public double multiplicacao(double n1, double n2) {
+        return n1 * n2;
+    }
+
+    public double divisao (double n1, double n2){
+        return n1 / n2;
+    }
+}
