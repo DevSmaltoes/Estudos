@@ -6,6 +6,55 @@
     "configurations": [
         {
             "type": "java",
+            "name": "hotwheelsTest",
+            "request": "launch",
+            "mainClass": "playground.test.hotwheelsTest",
+            "projectName": "Java_727448d9"
+        },
+        {
+            "type": "java",
+            "name": "CarroTest",
+            "request": "launch",
+            "mainClass": "maratonajava.javacore.N_intermediario.test.CarroTest",
+            "projectName": "Java_727448d9"
+        },
+        {
+            "type": "java",
+            "name": "AnimeTest",
+            "request": "launch",
+            "mainClass": "maratonajava.javacore.intermediario.test.AnimeTest",
+            "projectName": "Java_727448d9"
+        },
+        {
+            "type": "java",
+            "name": "AnimeTest",
+            "request": "launch",
+            "mainClass": "maratonajava.javacore.sobrecarga.test.AnimeTest",
+            "projectName": "Java_727448d9"
+        },
+        {
+            "type": "java",
+            "name": "pessoaTest",
+            "request": "launch",
+            "mainClass": "maratonajava.javacore.metodosclasses.test.pessoaTest",
+            "projectName": "Java_727448d9"
+        },
+        {
+            "type": "java",
+            "name": "funcionarioTest",
+            "request": "launch",
+            "mainClass": "maratonajava.javacore.metodosclasses.test.funcionarioTest",
+            "projectName": "Java_727448d9"
+        },
+        {
+            "type": "java",
+            "name": "calculadoraTest",
+            "request": "launch",
+            "mainClass": "maratonajava.javacore.metodosclasses.test.calculadoraTest",
+            "projectName": "Java_727448d9"
+        },
+        {
+            "type": "java",
             "name": "exercicioRepeticau",
             "request": "launch",
             "mainClass": "maratonajava.introdução.exercicioRepeticau",

@@ -1,0 +1,11 @@
+STATIC
+
+o modificador static não é um atributo do objeto carro, não é uma variavel que é instanciada quando um objeto do tipo carro é criado,
+o modificador static é algo da classe Carro, algo que pertence a ela, não ao objeto
+
+EXEMPLO - cada carro tem uma marca diferente, mas quando mudamos a velocidadeLimite, todos os carros terão sua velocidadeLimite alterada, pois
+é algo da classe carro
+
+STATIC EM MÉTODOS
+
+métodos são a mesma coisa, ela fica na classe, não no objeto, e métodos estaticos não podem acessae variaveis instânciadaveis

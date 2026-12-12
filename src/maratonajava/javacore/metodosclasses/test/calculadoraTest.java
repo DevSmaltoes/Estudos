@@ -11,5 +11,7 @@ public class calculadoraTest {
         double n2 = calc.divisao(1891, 134);
         System.out.println("multiplicação : "+n);
         System.out.println("divisão : "+n2);
+        calc.somaVarArgs(1, 4, 2, 4, 2, 6, 7, 67, 12);
+
     }
 }
