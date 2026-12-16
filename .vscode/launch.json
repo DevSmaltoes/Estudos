@@ -6,6 +6,34 @@
     "configurations": [
         {
             "type": "java",
+            "name": "HerancaTest",
+            "request": "launch",
+            "mainClass": "maratonajava.javacore.heranca.test.HerancaTest",
+            "projectName": "Java_727448d9"
+        },
+        {
+            "type": "java",
+            "name": "SeminarioMain",
+            "request": "launch",
+            "mainClass": "maratonajava.javacore.exercicioassociacao.test.SeminarioMain",
+            "projectName": "Java_727448d9"
+        },
+        {
+            "type": "java",
+            "name": "ScannerTest",
+            "request": "launch",
+            "mainClass": "maratonajava.javacore.associacao.test.ScannerTest",
+            "projectName": "Java_727448d9"
+        },
+        {
+            "type": "java",
+            "name": "jogadorTest",
+            "request": "launch",
+            "mainClass": "maratonajava.javacore.associacao.test.jogadorTest",
+            "projectName": "Java_727448d9"
+        },
+        {
+            "type": "java",
             "name": "hotwheelsTest",
             "request": "launch",
             "mainClass": "playground.test.hotwheelsTest",

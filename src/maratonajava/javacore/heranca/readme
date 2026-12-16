@@ -1,0 +1,30 @@
+# Herança
+
+## Object
+Toda classe Java herda direta ou indiretamente de `java.lang.Object`. Se uma classe não declara `extends`, ela herda de `Object`.
+
+## extends
+Uma classe pode estender outra usando `extends`. Java permite estender apenas uma classe. Os membros acessíveis da classe pai são herdados; construtores não são.
+
+## super
+A palavra-chave `super` permite acessar membros da superclasse do objeto atual, como chamar um construtor ou método da classe pai.
+
+## protected
+Membros `protected` podem ser acessados no mesmo pacote e, fora dele, por subclasses, respeitando as regras de acesso. Importar uma classe não concede acesso.
+
+## final
+`final` em uma variável impede que ela receba outro valor; em uma classe, impede que ela seja estendida; em um método, impede que ele seja sobrescrito. Uma referência `final` ainda pode apontar para um objeto mutável.
+
+## enum
+usamos o `enum` para definir valores fixos que devem ser utilizados, dando maior segurança no código.
+ele é usado pra escolher entre alguns tipos declarados na classe própria do enum
+
+os enum podem ter um método que tem que ser sobreescrito (eu acho), e a classe que será sobrecarregada tem que ter o modificador `abstract`
+
+## MÉTODOS ABSTRATAS
+
+métodos sem corpo (body)
+
+## CLASSES ABSTRATAS
+
+Classes abstratas são classes que não podem ser instânciadas, elas são usadas para dar 'escopo' para a classe
