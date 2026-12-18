@@ -1,5 +1,6 @@
 package maratonajava.javacore.polimorfismo.services;
 
+import maratonajava.javacore.polimorfismo.model.Notebook;
 import maratonajava.javacore.polimorfismo.model.Produto;
 
 public class Relatorio {
@@ -8,6 +9,12 @@ public class Relatorio {
         System.out.println("nome: "+produto.getNome());
         System.out.println("valor: "+produto.getValor());
         System.out.println("imposto: "+produto.Imposto());
+
+        if(produto instanceof Notebook) {
+            Notebook note = (Notebook) produto;
+            System.out.println("vida util: "+note.getVidaUtil());
+        }
+
         System.out.println();
     }
 }

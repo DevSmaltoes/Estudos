@@ -4,16 +4,17 @@ quando criamos uma variavel de referência  (exemplo: Classe a = new Classe()) d
 quando usamos uma classe mais génerica (exemplo: Pai b = new Filho()) como variavel de referência para um fiho mais espécifico, alguns conteúdos daquele objeto não conseguiram ser acesados
 pois a variavel de referência é de um tipo mais génerico, isso é polimorfismo
 
-## EXEMPLO - POLIMORFISMO
-
-um controle usado em uma tv, a tv possui o youtube, amazon e netflix, o controle possui os botões para acessar aqueles aplicativos, qaundo compramos uma nova tv mais moderna, com o pluto tv (exemplo)
-o controle não consegue acessar aquele aplicativo, pois é não possui um botão para ele (classe génerica).
-
 ## EXEMPLO COM ESSE CODIGO
 
-criamos um relatório.java e um método para gerar o relatório, temos que passar como argumento um objeto da classe Produto, como Computador É um produto (herda ele) passamos ele como referência.
-A mesma lógica funciona para o Notebook, ele herda de Computador, que É um Produto, por isso, Notebook também é um produto 👍
+criamos um relatório.java e um método para gerar o relatório, temos que passar como argumento um objeto da classe `Produto`, como Computador É um `produto` (herda ele) passamos ele como referência.
+A mesma lógica funciona para o Notebook, ele herda de Computador, que É um `Produto`, por isso, Notebook também é um `produto` 👍
 
-## MAIS
+## OUTRO EXEMPLO, ESSE É BOM!
 
-o exemplo do controle não está muito bom, mas ok 🥰
+quandos criamos um array, ele precisa de um tipo primitivo ou classe, quando criamos um array do tipo Computador (com os itens Celular, Computador, notebook) apenas o Computador (e suas subclasses, pois também são computadores) será aceito nesse array, pois ele É um Computador (como pede o array), se mudarmos o tipo para Celular, apenas o celular séra aceito (e suas subclasses), pois ele É um celular, mas caso mudemos para `Produto`, todos eles serão aceitos, pois eles são `Produto`s.
+Isso é Polimorfismo, pois podemos tratar objetos de classes diferentes, pelo seu tipo em comum (nesse caso, `produto`)
+
+## INSTANCEOF
+
+verifica se o tipo de uma variavel é igual a outra
+exemplo: A instanceof B (retorna boolean)
