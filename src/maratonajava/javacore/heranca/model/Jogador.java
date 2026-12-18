@@ -18,9 +18,7 @@ public abstract class Jogador extends Object{
         this.poção = poção;
     }
     
-    public void atacar() {
-        System.out.println(this.nome+" atacou");
-    }
+    public abstract void atacar();
 
     public String getNome() {
         return nome;

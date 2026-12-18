@@ -51,6 +51,13 @@ public class Mago extends Jogador {
                 + magia;
     }
 
+    @Override
+    public void atacar() {
+        System.out.println(this.nome+" atacou");
+    }
+
+
+
     public Mago(String nome, int vida, Pocoes poção, magias magia) {
         super(nome, vida, poção);
         this.magia = magia;

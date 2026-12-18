@@ -1,0 +1,13 @@
+package maratonajava.javacore.polimorfismo.services;
+
+import maratonajava.javacore.polimorfismo.model.Produto;
+
+public class Relatorio {
+    public static void RelatorioDoProduto(Produto produto) {
+        System.out.println("relatório para produto");
+        System.out.println("nome: "+produto.getNome());
+        System.out.println("valor: "+produto.getValor());
+        System.out.println("imposto: "+produto.Imposto());
+        System.out.println();
+    }
+}

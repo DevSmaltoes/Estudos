@@ -1,0 +1,28 @@
+## INTERFACES
+
+São usadas para, quando criar uma classe, elas criam uma regra/contrato, que deve ser implementado por todas as classes que a utilizam.
+
+## EXEMPLO - INTERFACE
+
+quando criamos uma interface `animal`, nela, possui umm `contrato` que deve ser seguido (todas as classes deve implementa-lá).
+tipo, todo animal tem a ação de andar (isso é um contrato), toda classe tem sua forma diferente de andar, nenhum apode ficar sem ela.
+
+## IMPLEMENTS
+
+para usar uma interface, se usa implement, você pode usar mais de uma interface.
+
+## DEFAULT
+
+quando uma classe utiliza uma interface, ela deve usa aquela implementação que está sendo passada na interface.
+quando alguém coloca mais uma implementação, todas as classes que não a tem quebram, por isso temos o modificador default.
+ele precisa ter corpo (diferente das outras) e pode ser sobreescrita sem quebrar nada.
+para chama-lá, é necessario um um objeto, métodos `static` podem ser chamados pelo nome da classe.
+
+## ATRIBUTOS
+
+uma interface pode ter atributos.
+todos eles são constantes
+
+## MAIS
+
+não podemos criar objetos de interfaces, mas pode chamar métodos por eles.

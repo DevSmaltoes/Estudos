@@ -6,6 +6,20 @@
     "configurations": [
         {
             "type": "java",
+            "name": "PolimorfismoTest",
+            "request": "launch",
+            "mainClass": "maratonajava.javacore.polimorfismo.test.PolimorfismoTest",
+            "projectName": "Java_727448d9"
+        },
+        {
+            "type": "java",
+            "name": "AnimalTest",
+            "request": "launch",
+            "mainClass": "maratonajava.javacore.interfaces.test.AnimalTest",
+            "projectName": "Java_727448d9"
+        },
+        {
+            "type": "java",
             "name": "HerancaTest",
             "request": "launch",
             "mainClass": "maratonajava.javacore.heranca.test.HerancaTest",

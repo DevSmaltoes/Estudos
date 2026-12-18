@@ -23,7 +23,17 @@ os enum podem ter um método que tem que ser sobreescrito (eu acho), e a classe 
 
 ## MÉTODOS ABSTRATAS
 
-métodos sem corpo (body)
+métodos sem corpo (body), as classes que a extendem (herdam) tem que implementá-las, mesmo sem nenhuma funcionalidade
+se outra classe `abstrata` extendem outra classe, seus filhos também devem implementar o método do avô (pai do pai)
+
+        avô (método abstrato qualquer)
+        |
+        |
+        pai (também é abstrato, também herda o método abstrato)
+        |
+        |
+        filho (não é abstrato, têm que implementar o método abstrato do avô)
+
 
 ## CLASSES ABSTRATAS
 
