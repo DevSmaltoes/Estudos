@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "ExercicioTest",
+            "request": "launch",
+            "mainClass": "maratonajava.javacore.exerciciofinalle.test.ExercicioTest",
+            "projectName": "Java_727448d9"
+        },
+        {
+            "type": "java",
             "name": "PolimorfismoTest",
             "request": "launch",
             "mainClass": "maratonajava.javacore.polimorfismo.test.PolimorfismoTest",
