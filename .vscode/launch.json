@@ -6,51 +6,65 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Exceptions02",
+            "request": "launch",
+            "mainClass": "maratonajava.javacore.exceptions.tryy.Exceptions02",
+            "projectName": "Java_727448d9"
+        },
+        {
+            "type": "java",
+            "name": "Exceptions01",
+            "request": "launch",
+            "mainClass": "maratonajava.javacore.exceptions.tryy.Exceptions01",
+            "projectName": "Java_727448d9"
+        },
+        {
+            "type": "java",
             "name": "ExercicioTest",
             "request": "launch",
-            "mainClass": "maratonajava.javacore.exerciciofinalle.test.ExercicioTest",
+            "mainClass": "maratonajava.javacore.classe.exerciciofinalle.test.ExercicioTest",
             "projectName": "Java_727448d9"
         },
         {
             "type": "java",
             "name": "PolimorfismoTest",
             "request": "launch",
-            "mainClass": "maratonajava.javacore.polimorfismo.test.PolimorfismoTest",
+            "mainClass": "maratonajava.javacore.classe.polimorfismo.test.PolimorfismoTest",
             "projectName": "Java_727448d9"
         },
         {
             "type": "java",
             "name": "AnimalTest",
             "request": "launch",
-            "mainClass": "maratonajava.javacore.interfaces.test.AnimalTest",
+            "mainClass": "maratonajava.javacore.classe.interfaces.test.AnimalTest",
             "projectName": "Java_727448d9"
         },
         {
             "type": "java",
             "name": "HerancaTest",
             "request": "launch",
-            "mainClass": "maratonajava.javacore.heranca.test.HerancaTest",
+            "mainClass": "maratonajava.javacore.classe.heranca.test.HerancaTest",
             "projectName": "Java_727448d9"
         },
         {
             "type": "java",
             "name": "SeminarioMain",
             "request": "launch",
-            "mainClass": "maratonajava.javacore.exercicioassociacao.test.SeminarioMain",
+            "mainClass": "maratonajava.javacore.classe.exercicioassociacao.test.SeminarioMain",
             "projectName": "Java_727448d9"
         },
         {
             "type": "java",
             "name": "ScannerTest",
             "request": "launch",
-            "mainClass": "maratonajava.javacore.associacao.test.ScannerTest",
+            "mainClass": "maratonajava.javacore.classe.associacao.test.ScannerTest",
             "projectName": "Java_727448d9"
         },
         {
             "type": "java",
             "name": "jogadorTest",
             "request": "launch",
-            "mainClass": "maratonajava.javacore.associacao.test.jogadorTest",
+            "mainClass": "maratonajava.javacore.classe.associacao.test.jogadorTest",
             "projectName": "Java_727448d9"
         },
         {
@@ -64,42 +78,42 @@
             "type": "java",
             "name": "CarroTest",
             "request": "launch",
-            "mainClass": "maratonajava.javacore.N_intermediario.test.CarroTest",
+            "mainClass": "maratonajava.javacore.classe.N_intermediario.test.CarroTest",
             "projectName": "Java_727448d9"
         },
         {
             "type": "java",
             "name": "AnimeTest",
             "request": "launch",
-            "mainClass": "maratonajava.javacore.intermediario.test.AnimeTest",
+            "mainClass": "maratonajava.javacore.classe.intermediario.test.AnimeTest",
             "projectName": "Java_727448d9"
         },
         {
             "type": "java",
             "name": "AnimeTest",
             "request": "launch",
-            "mainClass": "maratonajava.javacore.sobrecarga.test.AnimeTest",
+            "mainClass": "maratonajava.javacore.classe.sobrecarga.test.AnimeTest",
             "projectName": "Java_727448d9"
         },
         {
             "type": "java",
             "name": "pessoaTest",
             "request": "launch",
-            "mainClass": "maratonajava.javacore.metodosclasses.test.pessoaTest",
+            "mainClass": "maratonajava.javacore.classe.metodosclasses.test.pessoaTest",
             "projectName": "Java_727448d9"
         },
         {
             "type": "java",
             "name": "funcionarioTest",
             "request": "launch",
-            "mainClass": "maratonajava.javacore.metodosclasses.test.funcionarioTest",
+            "mainClass": "maratonajava.javacore.classe.metodosclasses.test.funcionarioTest",
             "projectName": "Java_727448d9"
         },
         {
             "type": "java",
             "name": "calculadoraTest",
             "request": "launch",
-            "mainClass": "maratonajava.javacore.metodosclasses.test.calculadoraTest",
+            "mainClass": "maratonajava.javacore.classe.metodosclasses.test.calculadoraTest",
             "projectName": "Java_727448d9"
         },
         {
