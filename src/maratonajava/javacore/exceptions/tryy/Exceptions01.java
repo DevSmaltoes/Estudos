@@ -6,9 +6,10 @@ import java.io.IOException;
 public class Exceptions01 {
     public static void main(String[] args) {
         CriarArquivo();
+        System.out.println("texto");
     }
 
-    public static void CriarArquivo() {
+    private static void CriarArquivo() {
         File file = new File("src\\maratonajava\\javacore\\exceptions\\tryy\\teste.txt");
 
         try {
@@ -16,6 +17,8 @@ public class Exceptions01 {
             System.out.println("arquivo criado "+isCriado);
         } catch (IOException e) {
             e.printStackTrace();
+        } finally {
+            System.out.println("execução finalizada");
         }
     }
 }
