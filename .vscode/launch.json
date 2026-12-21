@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Exceptions03",
+            "request": "launch",
+            "mainClass": "maratonajava.javacore.exceptions.tryy.Exceptions03",
+            "projectName": "Java_727448d9"
+        },
+        {
+            "type": "java",
             "name": "Exceptions02",
             "request": "launch",
             "mainClass": "maratonajava.javacore.exceptions.tryy.Exceptions02",

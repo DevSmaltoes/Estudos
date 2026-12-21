@@ -20,5 +20,5 @@ public class Exceptions01 {
         } finally {
             System.out.println("execução finalizada");
         }
-    }
+    } 
 }
