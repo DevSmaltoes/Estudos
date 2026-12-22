@@ -6,6 +6,20 @@
     "configurations": [
         {
             "type": "java",
+            "name": "wrappers01",
+            "request": "launch",
+            "mainClass": "maratonajava.javacore.wrappers.wrappers01",
+            "projectName": "Java_727448d9"
+        },
+        {
+            "type": "java",
+            "name": "TryWithResources",
+            "request": "launch",
+            "mainClass": "maratonajava.javacore.exceptions.tryy.TryWithResources",
+            "projectName": "Java_727448d9"
+        },
+        {
+            "type": "java",
             "name": "Exceptions03",
             "request": "launch",
             "mainClass": "maratonajava.javacore.exceptions.tryy.Exceptions03",

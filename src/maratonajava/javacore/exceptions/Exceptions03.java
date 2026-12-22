@@ -1,4 +1,4 @@
-package maratonajava.javacore.exceptions.tryy;
+package maratonajava.javacore.exceptions;
 
 public class Exceptions03 {
     public static void main(String[] args) {

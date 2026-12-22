@@ -42,5 +42,5 @@ Quando estamos trabalhando com alguns arquivos de texto (exemplo), nós precisam
 
 ## CRIAR EXCEPTIONS CUSTOMIZADAS
 
-Para criar exceptions customizadas, você cria uma nova classe (geralmente terminada em Exception) que herde de exception (ou suas subclasses) e pronto.
+Para criar exceptions customizadas, você cria uma nova classe (geralmente terminada em Exception) que herde de exception (ou suas subclasses).
 

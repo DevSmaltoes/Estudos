@@ -1,4 +1,4 @@
-package maratonajava.javacore.exceptions.tryy;
+package maratonajava.javacore.exceptions;
 
 import java.io.File;
 import java.io.IOException;
