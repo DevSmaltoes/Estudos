@@ -1,7 +1,3 @@
-## CLASSES UTILITARIAS
-
-São classes que possuem métodos estáticos que podem ser utilizados sem a necessidade de instanciar um objeto da classe. Elas são muito úteis para realizar operações comuns, como manipulação de strings, números, datas, entre outros.
-
 ## WRAPPERS
 
 são classes que representam os tipos primitivos em classes que oferecem métodos para manipulação desses valores. Por exemplo, a classe `Integer` é um wrapper para o tipo primitivo `int`, e a classe `Double` é um wrapper para o tipo primitivo `double`. Essas classes permitem que você trate os tipos primitivos como objetos, oferecendo métodos úteis para conversão, comparação e outras operações.

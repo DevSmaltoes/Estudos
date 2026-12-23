@@ -1,0 +1,3 @@
+## CLASSES UTILITARIAS
+
+São classes que possuem métodos estáticos que podem ser utilizados sem a necessidade de instanciar um objeto da classe. Elas são muito úteis para realizar operações comuns, como manipulação de strings, números, datas, entre outros.

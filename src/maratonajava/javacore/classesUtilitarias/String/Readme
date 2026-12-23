@@ -1,0 +1,11 @@
+## STRING
+
+String é uma classe que facilita muito no dia a dia (para não cria um array de char, e ter que escrever letra por letra).
+quando criamos uma variavel de String, estamos criando uma variavel de referência para um objeto em memória armazenado no String pool (lugar onde os valores de String ficam) por isso, se perdemos a referência para aquele objeto, não conseguimos acessa-ló novamente (e o garbage collector leva ele).
+Quando criamos um String na forma literal de objeto (New String(valor)) ele fica no Heap, e guarda o valor no String pool.
+
+# STRINGBUILDER
+
+É uma classe diferente de String.
+Quando queremos adicionar um novo texto a uma String, ele adiciona aquele texto no String pool, e nunca modifica o texto original, o StringBuilder é diferente,
+ ele é uma classe, que modifica o valor daquele objeto (com .append), ou seja, é Mútavel

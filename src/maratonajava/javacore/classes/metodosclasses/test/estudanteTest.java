@@ -1,7 +1,7 @@
-package maratonajava.javacore.classes.metodosclasses.test;
+package maratonajava.javacore.classes.MetodosClasses.test;
 
-import maratonajava.javacore.classes.metodosclasses.models.estudante2;
-import maratonajava.javacore.classes.metodosclasses.models.impressora;
+import maratonajava.javacore.classes.MetodosClasses.models.estudante2;
+import maratonajava.javacore.classes.MetodosClasses.models.impressora;
 
 public class estudanteTest {
 

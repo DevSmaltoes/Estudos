@@ -1,6 +1,6 @@
-package maratonajava.javacore.classes.metodosclasses.test;
+package maratonajava.javacore.classes.MetodosClasses.test;
 
-import maratonajava.javacore.classes.metodosclasses.models.calculadora;
+import maratonajava.javacore.classes.MetodosClasses.models.calculadora;
 
 public class calculadoraTest {
     public static void main(String[] args) {

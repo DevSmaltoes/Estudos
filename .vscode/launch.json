@@ -6,6 +6,27 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Date01",
+            "request": "launch",
+            "mainClass": "maratonajava.javacore.classesUtilitarias.Date.Date01",
+            "projectName": "Java_727448d9"
+        },
+        {
+            "type": "java",
+            "name": "String02",
+            "request": "launch",
+            "mainClass": "maratonajava.javacore.classesUtilitarias.String.String02",
+            "projectName": "Java_727448d9"
+        },
+        {
+            "type": "java",
+            "name": "String01",
+            "request": "launch",
+            "mainClass": "maratonajava.javacore.classesUtilitarias.String.String01",
+            "projectName": "Java_727448d9"
+        },
+        {
+            "type": "java",
             "name": "wrappers01",
             "request": "launch",
             "mainClass": "maratonajava.javacore.wrappers.wrappers01",

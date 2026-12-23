@@ -1,4 +1,4 @@
-package maratonajava.javacore.classes.exercicioassociacao.model;
+package maratonajava.javacore.classes.ExercicioAssociacao.model;
 
 public class Professor {
     private String nome;

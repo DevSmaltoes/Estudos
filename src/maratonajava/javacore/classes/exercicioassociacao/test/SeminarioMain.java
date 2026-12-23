@@ -1,9 +1,9 @@
-package maratonajava.javacore.classes.exercicioassociacao.test;
+package maratonajava.javacore.classes.ExercicioAssociacao.test;
 
-import maratonajava.javacore.classes.exercicioassociacao.model.Estudantes;
-import maratonajava.javacore.classes.exercicioassociacao.model.Local;
-import maratonajava.javacore.classes.exercicioassociacao.model.Professor;
-import maratonajava.javacore.classes.exercicioassociacao.model.Seminarios;
+import maratonajava.javacore.classes.ExercicioAssociacao.model.Estudantes;
+import maratonajava.javacore.classes.ExercicioAssociacao.model.Local;
+import maratonajava.javacore.classes.ExercicioAssociacao.model.Professor;
+import maratonajava.javacore.classes.ExercicioAssociacao.model.Seminarios;
 
 public class SeminarioMain {
     public static void main(String[] args) {

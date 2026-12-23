@@ -1,4 +1,4 @@
-package maratonajava.javacore.wrappers;
+package maratonajava.javacore.classesUtilitarias.wrappers;
 
 public class wrappers01 {
     public static void main(String[] args) {

@@ -1,6 +1,6 @@
-package maratonajava.javacore.classes.metodosclasses.test;
+package maratonajava.javacore.classes.MetodosClasses.test;
 
-import maratonajava.javacore.classes.metodosclasses.models.funcionario;
+import maratonajava.javacore.classes.MetodosClasses.models.funcionario;
 
 public class funcionarioTest {
     public static void main(String[] args) {

@@ -1,4 +1,4 @@
-package maratonajava.javacore.classes.metodosclasses.models;
+package maratonajava.javacore.classes.MetodosClasses.models;
 
 public class pessoa {
     /*
