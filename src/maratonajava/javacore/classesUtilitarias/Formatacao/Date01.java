@@ -1,4 +1,4 @@
-package maratonajava.javacore.classesUtilitarias.Date;
+package maratonajava.javacore.classesUtilitarias.Formatacao;
 
 import java.text.DateFormat;
 import java.util.Calendar;
